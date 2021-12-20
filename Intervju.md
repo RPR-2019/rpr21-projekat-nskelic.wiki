@@ -17,7 +17,6 @@ Tema: "Aplikacija za evidenciju inspekcijskih poslova"
 8. Da li se poslovi koji su obavljeni treaju arhivirati?
 
 9. Koje sve mogućnosti i radnje želite da aplikacija pruža?
-_Glavne mogućnosti kao inspektor su kreiranje termina, spašavanje relevantnih bilješki/dokumenata za već obavljene termine a kao administrator kreiranje samih računa za inspektore i mogućnost upravljanja svih dokumenata svih inspektora (ukoliko je riječ o neispravim dokumentima i slično).
 
 10. Imate li nekih posebnih želja vezano za izgled aplikacije(navigacija, unos, izgled prozora, akcije)?
 
